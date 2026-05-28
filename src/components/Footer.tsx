@@ -1,8 +1,10 @@
+import { useEffect } from "react";
+
 export function Footer() {
     const currentYear = new Date().getFullYear();
-
+    useEffect(()=>{console.log("footer cargado")},[]);
     return (
-        <footer className="bg-gray-100 border-t border-gray-200 py-8">
+        <footer className="border-t border-gray-200 py-8">
             <div className="max-w-6xl mx-auto px-4">
                 <div className="flex justify-between items-center">
                     <p className="text-gray-600 text-sm">
